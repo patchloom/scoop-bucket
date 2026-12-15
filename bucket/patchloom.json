@@ -1,16 +1,16 @@
 {
-    "version": "0.38.0",
+    "version": "0.39.0",
     "description": "Structured file editing CLI for AI agents: search, replace, patch, doc, md, AST, and MCP.",
     "homepage": "https://github.com/patchloom/patchloom",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.38.0/patchloom-x86_64-pc-windows-msvc.zip",
-            "hash": "517b8d1593a5cf1854034298e29c61e8e27187e951a27ca8a4b4180b7d5f68c2"
+            "url": "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.39.0/patchloom-x86_64-pc-windows-msvc.zip",
+            "hash": "bface33ce67fea0603fe4bd5e38688deb4915fa14f4f1e25913f299153d5016f"
         },
         "arm64": {
-            "url": "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.38.0/patchloom-aarch64-pc-windows-msvc.zip",
-            "hash": "9bf1f1a0f9562ddc8309f9c50723197c21d538a3628e5576c4b40250787975c8"
+            "url": "https://github.com/patchloom/patchloom/releases/download/patchloom-v0.39.0/patchloom-aarch64-pc-windows-msvc.zip",
+            "hash": "9f01a0b70c956ee9a6dd78f0a80b8107246ca972c8397b9c5a91855e7cfab0b3"
         }
     },
     "bin": "patchloom.exe",
